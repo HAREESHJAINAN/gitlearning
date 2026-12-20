@@ -1,5 +1,0 @@
-print("Hello, Git!")
-print("My first Git repository")
-print("Learning Azure Data Engineering")
-print("Learning Git version control")
-print("Preparing for Azure Data Engineering")
